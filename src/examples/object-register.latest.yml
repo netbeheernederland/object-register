@@ -24,54 +24,72 @@ dcterms:conformsTo:
     '@type': cim:GeographicalRegion
     cim:IdentifiedObject.mRID: 3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.name: NL
+    skos:exactMatch:
+      '@id': https://www.iso.org/obp/ui/#iso:pub:PUB500001:en
   - '@id': urn:uuid:9720c3bf-c710-48e8-958e-7bcc249a7304
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 9720c3bf-c710-48e8-958e-7bcc249a7304
     cim:IdentifiedObject.name: Coteq Netbeheer B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:158a245d-79f4-4380-bf77-5f128dc3dee8
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 158a245d-79f4-4380-bf77-5f128dc3dee8
     cim:IdentifiedObject.name: Enexis Netbeheer B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:43da9130-5c92-4cc0-bcdb-231295386b4f
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 43da9130-5c92-4cc0-bcdb-231295386b4f
     cim:IdentifiedObject.name: Gasunie Transport Services B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/ra9pp
   - '@id': urn:uuid:4f74c8e2-adb5-4815-9607-eb00fb6a0d55
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 4f74c8e2-adb5-4815-9607-eb00fb6a0d55
     cim:IdentifiedObject.name: Liander N.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:c2f1ba6c-2429-4fc1-9d19-50bf9c1be528
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: c2f1ba6c-2429-4fc1-9d19-50bf9c1be528
     cim:IdentifiedObject.name: N.V. RENDO
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:0d00cb60-dd49-4d00-a720-19a0025807f0
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 0d00cb60-dd49-4d00-a720-19a0025807f0
     cim:IdentifiedObject.name: Stedin Netbeheer B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:2128cb2f-9425-4cf7-9462-9fd59e06542d
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 2128cb2f-9425-4cf7-9462-9fd59e06542d
     cim:IdentifiedObject.name: TenneT TSO B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/ra9pp
   - '@id': urn:uuid:21ba2c21-33a7-487d-9618-789334963e62
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.mRID: 21ba2c21-33a7-487d-9618-789334963e62
     cim:IdentifiedObject.name: Westland Infra Netbeheer B.V.
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/jwdiz
   - '@id': urn:uuid:98b04fac-0fe4-4e07-b384-3dfee6a6b79c
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -79,6 +97,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage 0.23 kV
     cim:IdentifiedObject.mRID: 98b04fac-0fe4-4e07-b384-3dfee6a6b79c
     cim:IdentifiedObject.name: AC-0-23
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/qi8ja
   - '@id': urn:uuid:b7482b2f-bcb8-46e9-99b1-e0cd09f3c205
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -86,6 +106,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 0.4 kV
     cim:IdentifiedObject.mRID: b7482b2f-bcb8-46e9-99b1-e0cd09f3c205
     cim:IdentifiedObject.name: AC-0-4
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/qi8ja
   - '@id': urn:uuid:a8d1b6b0-2ca4-4cbe-baa8-deaef08488fc
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -93,6 +115,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage 0.7 kV
     cim:IdentifiedObject.mRID: a8d1b6b0-2ca4-4cbe-baa8-deaef08488fc
     cim:IdentifiedObject.name: AC-0-7
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/qi8ja
   - '@id': urn:uuid:b6140325-2576-4bd6-8da4-1238c2328bf2
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -100,6 +124,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage 3 kV
     cim:IdentifiedObject.mRID: b6140325-2576-4bd6-8da4-1238c2328bf2
     cim:IdentifiedObject.name: AC-3
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/qi8ja
   - '@id': urn:uuid:8b7d8dbc-53ad-445a-b557-32633ecf1aa9
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -107,6 +133,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 6 kV
     cim:IdentifiedObject.mRID: 8b7d8dbc-53ad-445a-b557-32633ecf1aa9
     cim:IdentifiedObject.name: AC-6
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/qi8ja
   - '@id': urn:uuid:45b9413e-a116-4952-8cf8-aeb4b2e53348
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -114,6 +142,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 10 kV
     cim:IdentifiedObject.mRID: 45b9413e-a116-4952-8cf8-aeb4b2e53348
     cim:IdentifiedObject.name: AC-10
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/mrhy7
   - '@id': urn:uuid:85712eb4-804b-49f8-9fab-d94ee29152ef
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -121,6 +151,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 13 kV
     cim:IdentifiedObject.mRID: 85712eb4-804b-49f8-9fab-d94ee29152ef
     cim:IdentifiedObject.name: AC-13
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/mrhy7
   - '@id': urn:uuid:4ace87c9-16c7-4097-914f-d4551d7d8cd5
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -128,6 +160,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 20 kV
     cim:IdentifiedObject.mRID: 4ace87c9-16c7-4097-914f-d4551d7d8cd5
     cim:IdentifiedObject.name: AC-20
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/mrhy7
   - '@id': urn:uuid:1cefd53a-79bd-4ad4-aa9a-5a4ad0191ce2
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -135,6 +169,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 21 kV
     cim:IdentifiedObject.mRID: 1cefd53a-79bd-4ad4-aa9a-5a4ad0191ce2
     cim:IdentifiedObject.name: AC-21
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/mrhy7
   - '@id': urn:uuid:bbfd2dd8-005d-4c26-ab0d-285117d0309c
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -142,6 +178,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage 23 kV
     cim:IdentifiedObject.mRID: bbfd2dd8-005d-4c26-ab0d-285117d0309c
     cim:IdentifiedObject.name: AC-23
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/mrhy7
   - '@id': urn:uuid:d5445f84-09ac-4647-b6b2-ed81cc5ab76b
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -149,6 +187,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 25 kV
     cim:IdentifiedObject.mRID: d5445f84-09ac-4647-b6b2-ed81cc5ab76b
     cim:IdentifiedObject.name: AC-25
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/irw4s
   - '@id': urn:uuid:b2a3e748-1772-409d-a61f-1d6da09564c9
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -156,6 +196,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 30 kV
     cim:IdentifiedObject.mRID: b2a3e748-1772-409d-a61f-1d6da09564c9
     cim:IdentifiedObject.name: AC-30
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/irw4s
   - '@id': urn:uuid:c6dd6dc7-d8b0-4beb-b78d-9e472b038ffc
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -163,6 +205,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 33 kV
     cim:IdentifiedObject.mRID: c6dd6dc7-d8b0-4beb-b78d-9e472b038ffc
     cim:IdentifiedObject.name: AC-33
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/irw4s
   - '@id': urn:uuid:9289ba01-8394-4a4e-9346-ee82706babd1
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -170,6 +214,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage 50 kV
     cim:IdentifiedObject.mRID: 9289ba01-8394-4a4e-9346-ee82706babd1
     cim:IdentifiedObject.name: AC-50
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/irw4s
   - '@id': urn:uuid:1d57ef25-73e5-c940-de64-61253ce02e87
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -177,6 +223,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 66 kV
     cim:IdentifiedObject.mRID: 1d57ef25-73e5-c940-de64-61253ce02e87
     cim:IdentifiedObject.name: AC-66
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/irw4s
   - '@id': urn:uuid:b8e17237e0ca4fca9e4e285b80ab30d0
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -184,6 +232,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 110 kV
     cim:IdentifiedObject.mRID: b8e17237e0ca4fca9e4e285b80ab30d0
     cim:IdentifiedObject.name: AC-110
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/p8zjw
   - '@id': urn:uuid:e50ca4bd591d4c30bd6eca3635f70516
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -191,6 +241,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 150 kV
     cim:IdentifiedObject.mRID: e50ca4bd591d4c30bd6eca3635f70516
     cim:IdentifiedObject.name: AC-150
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/p8zjw
   - '@id': urn:uuid:7891a026ba2c42098556665efd13ba94
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -198,6 +250,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 220 kV
     cim:IdentifiedObject.mRID: 7891a026ba2c42098556665efd13ba94
     cim:IdentifiedObject.name: AC-220
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/esdhd
   - '@id': urn:uuid:b88e6bde11264fea83355102cd4f182c
     '@type': cim:BaseVoltage
     cim:BaseVoltage.nominalVoltage:
@@ -205,6 +259,8 @@ dcterms:conformsTo:
     cim:IdentifiedObject.description: Base voltage defined by ENTSO-E 380 kV
     cim:IdentifiedObject.mRID: b88e6bde11264fea83355102cd4f182c
     cim:IdentifiedObject.name: AC-380
+    skos:exactMatch:
+      '@id': https://begrippen.netbeheernederland.nl/doc/esdhd
   - '@id': urn:uuid:a6731e46-2c76-4d7e-bf91-e702989cf7f1
     '@type': cim:Voltage
     cim:Voltage.multiplier:
@@ -382,6 +438,8 @@ dcterms:conformsTo:
       '@id': urn:ogc:def:crs:EPSG::4326
     cim:IdentifiedObject.mRID: 8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
     cim:IdentifiedObject.name: WGS84
+    skos:exactMatch:
+      '@id': https://epsg.org/crs_4326/WGS-84.html
   # --- cim:BusNameMarker (EC-PTE) --------------------------------------------
   - '@id': urn:uuid:cde68de9-b722-4da5-a6cf-5a72edfa9d09
     '@type': cim:BusNameMarker

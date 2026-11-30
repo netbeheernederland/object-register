@@ -13,6 +13,7 @@ prefixes:
   linkml: https://w3id.org/linkml/
   nl: https://cim.ucaiug.io/ns/nl#
   unit: http://qudt.org/vocab/unit/
+  skos: http://www.w3.org/2004/02/skos/core#
 annotations:
   model_uri: https://modellen.netbeheernederland.nl/object-register-poc
   exchange_format: application/ld+json
@@ -148,6 +149,10 @@ classes:
           \ text naming the object.\r\n"
         slot_uri: cim:IdentifiedObject.name
         range: string
+        required: false
+        multivalued: false
+      exactMatch:
+        slot_uri: skos:exactMatch
         required: false
         multivalued: false
     class_uri: cim:IdentifiedObject
