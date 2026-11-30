@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier
+_commit: '0.6'
+_src_path: gh:netbeheernederland/template-dp
+description: Information model and master data for the NBNL Object Register.
+exchange_format: JSON-LD
+git_protocol: SSH
+name: object-register-poc
+title: Object Register

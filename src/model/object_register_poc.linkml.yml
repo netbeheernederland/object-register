@@ -1,0 +1,21 @@
+id: https://modellen.netbeheernederland.nl/object-register-poc
+name: object-register-poc
+description: |-
+    Information model and master data for the NBNL Object Register.
+title: Object Register
+license: https://www.apache.org/licenses/LICENSE-2.0.txt
+imports:
+- linkml:types
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cim: https://cim.ucaiug.io/ns#
+  dcterms: http://purl.org/dc/terms/
+  nbnl-term: https://begrippen.netbeheernederland.nl/id/
+  unit: http://qudt.org/vocab/unit/
+annotations:
+  model_uri: https://modellen.netbeheernederland.nl/object-register-poc
+  exchange_format: application/ld+json
+  model_type: data-product
+types: {}
+enums: {}
+classes: {}
