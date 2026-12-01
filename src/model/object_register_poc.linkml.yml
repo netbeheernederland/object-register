@@ -23,7 +23,8 @@ enums:
     enum_uri: nl:CRSUrnKind
     permissible_values:
       WGS84:
-        meaning: urn:ogc:def:crs:EPSG::4326
+        #meaning: 'urn:ogc:def:crs:EPSG::4326'
+        meaning: nl:replace_me
   UnitMultiplier:
     description: "The unit multipliers defined for the CIM.  When applied to unit\
       \ symbols, the unit symbol is treated as a derived unit. Regardless of the contents\

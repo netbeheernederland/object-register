@@ -435,7 +435,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
     '@type': cim:CoordinateSystem
     cim:CoordinateSystem.crsUrn:
-      '@id': urn:ogc:def:crs:EPSG::4326
+      '@id': nl:replace_me
     cim:IdentifiedObject.mRID: 8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
     cim:IdentifiedObject.name: WGS84
     skos:exactMatch:
@@ -455,3 +455,23 @@ dcterms:conformsTo:
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: a6df215c-1115-4248-84f2-d2e38b065833
     cim:IdentifiedObject.name: 'CP-PTE'
+  # --- cim:BusNameMarker (BP-PTE) --------------------------------------------
+  - '@id': urn:uuid:648dc2f8-e15f-4b24-908f-4e023dcaf232
+    '@type': cim:BusNameMarker
+    cim:IdentifiedObject.mRID: 648dc2f8-e15f-4b24-908f-4e023dcaf232
+    cim:IdentifiedObject.name: 'BP-PTE'
+  # --- cim:BusNameMarker (EC-BP) --------------------------------------------
+  - '@id': urn:uuid:187197e5-d162-4096-a1cc-1b71be43876f
+    '@type': cim:BusNameMarker
+    cim:IdentifiedObject.mRID: 187197e5-d162-4096-a1cc-1b71be43876f
+    cim:IdentifiedObject.name: 'EC-BP'
+  # --- cim:BusNameMarker (EC-ACL) --------------------------------------------
+  - '@id': urn:uuid:16376cba-70e8-49b0-b840-b3fa0d4ac434
+    '@type': cim:BusNameMarker
+    cim:IdentifiedObject.mRID: 16376cba-70e8-49b0-b840-b3fa0d4ac434
+    cim:IdentifiedObject.name: 'EC-ACL'
+  # --- cim:BusNameMarker (ACL-BP) --------------------------------------------
+  - '@id': urn:uuid:89eec545-9ff8-4a0d-a328-b8d6200179a8
+    '@type': cim:BusNameMarker
+    cim:IdentifiedObject.mRID: 89eec545-9ff8-4a0d-a328-b8d6200179a8
+    cim:IdentifiedObject.name: 'ACL-BP'

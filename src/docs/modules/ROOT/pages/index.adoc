@@ -1,3 +1,299 @@
-= Object Register
 
-Information model and master data for the NBNL Object Register.
+
+
+
+= NBNL Object Register
+
+Maintainer::
+    mailto:teamsemantiek@netbeheernederland.nl[Team Semantiek] (Netbeheer Nederland)
+
+
+Release date::
+    2026-10-28
+
+
+The _NBNL Object Register_ is a predefined, controlled set of permissible
+values used to ensure consistency and interoperability in data exchange,
+validation, and interpretation. Each value in the list provides a clear
+definition and may be associated with metadata such as descriptions, status, or
+authoritative source.
+
+This list is maintained by _Team Semantiek_ and is considered authoritative
+within the scope of the object register.
+
+
+
+
+
+== cim:BaseVoltage
+
+[cols="3,3,4,3",width=100%]
+|===
+|mRID |Name |Description |Definition
+
+
+|98b04fac-0fe4-4e07-b384-3dfee6a6b79c
+|AC-0-23
+|Base voltage 0.23 kV
+|https://begrippen.netbeheernederland.nl/doc/qi8ja[Definition]
+
+
+|b7482b2f-bcb8-46e9-99b1-e0cd09f3c205
+|AC-0-4
+|Base voltage defined by ENTSO-E 0.4 kV
+|https://begrippen.netbeheernederland.nl/doc/qi8ja[Definition]
+
+
+|a8d1b6b0-2ca4-4cbe-baa8-deaef08488fc
+|AC-0-7
+|Base voltage 0.7 kV
+|https://begrippen.netbeheernederland.nl/doc/qi8ja[Definition]
+
+
+|b6140325-2576-4bd6-8da4-1238c2328bf2
+|AC-3
+|Base voltage 3 kV
+|https://begrippen.netbeheernederland.nl/doc/qi8ja[Definition]
+
+
+|8b7d8dbc-53ad-445a-b557-32633ecf1aa9
+|AC-6
+|Base voltage defined by ENTSO-E 6 kV
+|https://begrippen.netbeheernederland.nl/doc/qi8ja[Definition]
+
+
+|45b9413e-a116-4952-8cf8-aeb4b2e53348
+|AC-10
+|Base voltage defined by ENTSO-E 10 kV
+|https://begrippen.netbeheernederland.nl/doc/mrhy7[Definition]
+
+
+|85712eb4-804b-49f8-9fab-d94ee29152ef
+|AC-13
+|Base voltage defined by ENTSO-E 13 kV
+|https://begrippen.netbeheernederland.nl/doc/mrhy7[Definition]
+
+
+|4ace87c9-16c7-4097-914f-d4551d7d8cd5
+|AC-20
+|Base voltage defined by ENTSO-E 20 kV
+|https://begrippen.netbeheernederland.nl/doc/mrhy7[Definition]
+
+
+|1cefd53a-79bd-4ad4-aa9a-5a4ad0191ce2
+|AC-21
+|Base voltage defined by ENTSO-E 21 kV
+|https://begrippen.netbeheernederland.nl/doc/mrhy7[Definition]
+
+
+|bbfd2dd8-005d-4c26-ab0d-285117d0309c
+|AC-23
+|Base voltage 23 kV
+|https://begrippen.netbeheernederland.nl/doc/mrhy7[Definition]
+
+
+|d5445f84-09ac-4647-b6b2-ed81cc5ab76b
+|AC-25
+|Base voltage defined by ENTSO-E 25 kV
+|https://begrippen.netbeheernederland.nl/doc/irw4s[Definition]
+
+
+|b2a3e748-1772-409d-a61f-1d6da09564c9
+|AC-30
+|Base voltage defined by ENTSO-E 30 kV
+|https://begrippen.netbeheernederland.nl/doc/irw4s[Definition]
+
+
+|c6dd6dc7-d8b0-4beb-b78d-9e472b038ffc
+|AC-33
+|Base voltage defined by ENTSO-E 33 kV
+|https://begrippen.netbeheernederland.nl/doc/irw4s[Definition]
+
+
+|9289ba01-8394-4a4e-9346-ee82706babd1
+|AC-50
+|Base voltage 50 kV
+|https://begrippen.netbeheernederland.nl/doc/irw4s[Definition]
+
+
+|1d57ef25-73e5-c940-de64-61253ce02e87
+|AC-66
+|Base voltage defined by ENTSO-E 66 kV
+|https://begrippen.netbeheernederland.nl/doc/irw4s[Definition]
+
+
+|b8e17237e0ca4fca9e4e285b80ab30d0
+|AC-110
+|Base voltage defined by ENTSO-E 110 kV
+|https://begrippen.netbeheernederland.nl/doc/p8zjw[Definition]
+
+
+|e50ca4bd591d4c30bd6eca3635f70516
+|AC-150
+|Base voltage defined by ENTSO-E 150 kV
+|https://begrippen.netbeheernederland.nl/doc/p8zjw[Definition]
+
+
+|7891a026ba2c42098556665efd13ba94
+|AC-220
+|Base voltage defined by ENTSO-E 220 kV
+|https://begrippen.netbeheernederland.nl/doc/esdhd[Definition]
+
+
+|b88e6bde11264fea83355102cd4f182c
+|AC-380
+|Base voltage defined by ENTSO-E 380 kV
+|https://begrippen.netbeheernederland.nl/doc/esdhd[Definition]
+
+
+|===
+
+
+
+== cim:BusNameMarker
+
+[cols="3,3,4,3",width=100%]
+|===
+|mRID |Name |Description |Definition
+
+
+|cde68de9-b722-4da5-a6cf-5a72edfa9d09
+|EC-PTE
+|
+|
+
+
+|0d66e108-3699-47a0-a331-2f4c5aada823
+|PTE-PTE
+|
+|
+
+
+|a6df215c-1115-4248-84f2-d2e38b065833
+|CP-PTE
+|
+|
+
+
+|648dc2f8-e15f-4b24-908f-4e023dcaf232
+|BP-PTE
+|
+|
+
+
+|187197e5-d162-4096-a1cc-1b71be43876f
+|EC-BP
+|
+|
+
+
+|16376cba-70e8-49b0-b840-b3fa0d4ac434
+|EC-ACL
+|
+|
+
+
+|89eec545-9ff8-4a0d-a328-b8d6200179a8
+|ACL-BP
+|
+|
+
+
+|===
+
+
+
+== cim:CoordinateSystem
+
+[cols="3,3,4,3",width=100%]
+|===
+|mRID |Name |Description |Definition
+
+
+|8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
+|WGS84
+|
+|https://epsg.org/crs_4326/WGS-84.html[Definition]
+
+
+|===
+
+
+
+== cim:GeographicalRegion
+
+[cols="3,3,4,3",width=100%]
+|===
+|mRID |Name |Description |Definition
+
+
+|3061d9bc-a20e-4b72-85b7-042c731f86be
+|NL
+|
+|https://www.iso.org/obp/ui/#iso:pub:PUB500001:en[Definition]
+
+
+|===
+
+
+
+== cim:SubGeographicalRegion
+
+[cols="3,3,4,3",width=100%]
+|===
+|mRID |Name |Description |Definition
+
+
+|9720c3bf-c710-48e8-958e-7bcc249a7304
+|Coteq Netbeheer B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|158a245d-79f4-4380-bf77-5f128dc3dee8
+|Enexis Netbeheer B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|43da9130-5c92-4cc0-bcdb-231295386b4f
+|Gasunie Transport Services B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/ra9pp[Definition]
+
+
+|4f74c8e2-adb5-4815-9607-eb00fb6a0d55
+|Liander N.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|c2f1ba6c-2429-4fc1-9d19-50bf9c1be528
+|N.V. RENDO
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|0d00cb60-dd49-4d00-a720-19a0025807f0
+|Stedin Netbeheer B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|2128cb2f-9425-4cf7-9462-9fd59e06542d
+|TenneT TSO B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/ra9pp[Definition]
+
+
+|21ba2c21-33a7-487d-9618-789334963e62
+|Westland Infra Netbeheer B.V.
+|
+|https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
+
+
+|===
+
+
+
+

@@ -1,1 +1,9 @@
 = Object Register
+
+After updating the `object-register.latest.yml` file, run the following
+command to re-generate the index page manually.
+
+[source,bash]
+----
+$ cat output/examples/jsonld/object-register.latest.jsonld|gen-linkml-profile template src/templates/index.adoc.tpl > src/docs/modules/ROOT/pages/index.adoc
+----
