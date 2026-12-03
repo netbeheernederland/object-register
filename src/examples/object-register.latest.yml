@@ -435,7 +435,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
     '@type': cim:CoordinateSystem
     cim:CoordinateSystem.crsUrn:
-      '@id': nl:replace_me
+      '@id': urn:ogc:def:crs:EPSG::4326
     cim:IdentifiedObject.description: urn:ogc:def:crs:EPSG::4326
     cim:IdentifiedObject.mRID: 8dabcb33-6555-4ad8-a7ba-f1fb162ae98c
     cim:IdentifiedObject.name: WGS84
