@@ -9,7 +9,7 @@
   nl: https://cim.ucaiug.io/ns/nl#
   skos: http://www.w3.org/2004/02/skos/core#
   xsd: http://www.w3.org/2001/XMLSchema#
-'@id': urn:uuid:3ed60b10-4c15-47e0-b9fb-3fcadc2c1632
+'@id': urn:uuid:d8251c01-b5b9-4167-b976-e35d8896abae
 dcterms:title: NBNL Object Register
 dcterms:issued:
   '@value': "2026-10-28T00:00:00Z"
@@ -22,6 +22,7 @@ dcterms:conformsTo:
 '@graph':
   - '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
     '@type': cim:GeographicalRegion
+    cim:IdentifiedObject.description: The Netherlands is a country in Western Europe, bordered by Germany to the east, Belgium to the south and the North Sea to the west and north.
     cim:IdentifiedObject.mRID: 3061d9bc-a20e-4b72-85b7-042c731f86be
     cim:IdentifiedObject.name: NL
     skos:exactMatch:
@@ -30,6 +31,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: 9720c3bf-c710-48e8-958e-7bcc249a7304
     cim:IdentifiedObject.name: Coteq Netbeheer B.V.
     skos:exactMatch:
@@ -38,6 +40,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: 158a245d-79f4-4380-bf77-5f128dc3dee8
     cim:IdentifiedObject.name: Enexis Netbeheer B.V.
     skos:exactMatch:
@@ -46,6 +49,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Transmission System Operator (TSO)
     cim:IdentifiedObject.mRID: 43da9130-5c92-4cc0-bcdb-231295386b4f
     cim:IdentifiedObject.name: Gasunie Transport Services B.V.
     skos:exactMatch:
@@ -54,6 +58,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: 4f74c8e2-adb5-4815-9607-eb00fb6a0d55
     cim:IdentifiedObject.name: Liander N.V.
     skos:exactMatch:
@@ -62,6 +67,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: c2f1ba6c-2429-4fc1-9d19-50bf9c1be528
     cim:IdentifiedObject.name: N.V. RENDO
     skos:exactMatch:
@@ -70,6 +76,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: 0d00cb60-dd49-4d00-a720-19a0025807f0
     cim:IdentifiedObject.name: Stedin Netbeheer B.V.
     skos:exactMatch:
@@ -78,6 +85,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Transmission System Operator (TSO)
     cim:IdentifiedObject.mRID: 2128cb2f-9425-4cf7-9462-9fd59e06542d
     cim:IdentifiedObject.name: TenneT TSO B.V.
     skos:exactMatch:
@@ -86,6 +94,7 @@ dcterms:conformsTo:
     '@type': cim:SubGeographicalRegion
     cim:SubGeographicalRegion.Region:
       '@id': urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be
+    cim:IdentifiedObject.description: Distribution System Operator (DSO)
     cim:IdentifiedObject.mRID: 21ba2c21-33a7-487d-9618-789334963e62
     cim:IdentifiedObject.name: Westland Infra Netbeheer B.V.
     skos:exactMatch:
@@ -445,34 +454,55 @@ dcterms:conformsTo:
   - '@id': urn:uuid:cde68de9-b722-4da5-a6cf-5a72edfa9d09
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: cde68de9-b722-4da5-a6cf-5a72edfa9d09
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`
     cim:IdentifiedObject.name: 'EC-PTE'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (PTE-PTE) --------------------------------------------
   - '@id': urn:uuid:0d66e108-3699-47a0-a331-2f4c5aada823
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 0d66e108-3699-47a0-a331-2f4c5aada823
+    cim:IdentifiedObject.description: Bridge between to hierarchical `PowerTransformerEnd`-s
     cim:IdentifiedObject.name: 'PTE-PTE'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (CP-PTE) --------------------------------------------
   - '@id': urn:uuid:a6df215c-1115-4248-84f2-d2e38b065833
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: a6df215c-1115-4248-84f2-d2e38b065833
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`, but limited to EV charge points (cluster of charge points)
     cim:IdentifiedObject.name: 'CP-PTE'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (BP-PTE) --------------------------------------------
   - '@id': urn:uuid:648dc2f8-e15f-4b24-908f-4e023dcaf232
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 648dc2f8-e15f-4b24-908f-4e023dcaf232
+    cim:IdentifiedObject.description: Bridge between a `BoundaryPoint` and a `PowerTransformerEnd`
     cim:IdentifiedObject.name: 'BP-PTE'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (EC-BP) --------------------------------------------
   - '@id': urn:uuid:187197e5-d162-4096-a1cc-1b71be43876f
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 187197e5-d162-4096-a1cc-1b71be43876f
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the `BoundaryPoint`
     cim:IdentifiedObject.name: 'EC-BP'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (EC-ACL) --------------------------------------------
   - '@id': urn:uuid:16376cba-70e8-49b0-b840-b3fa0d4ac434
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 16376cba-70e8-49b0-b840-b3fa0d4ac434
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `ACLineSegment`
     cim:IdentifiedObject.name: 'EC-ACL'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
   # --- cim:BusNameMarker (ACL-BP) --------------------------------------------
   - '@id': urn:uuid:89eec545-9ff8-4a0d-a328-b8d6200179a8
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 89eec545-9ff8-4a0d-a328-b8d6200179a8
+    cim:IdentifiedObject.description: One or more `ACLineSegment`-s related to the `BoundaryPoint`
     cim:IdentifiedObject.name: 'ACL-BP'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker

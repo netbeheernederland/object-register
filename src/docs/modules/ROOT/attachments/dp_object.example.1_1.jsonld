@@ -1,0 +1,168 @@
+{
+  "@context": {
+    "linkml": "https://w3id.org/linkml/",
+    "cbs": "https://www.cbs.nl/nl-nl/onze-diensten/methoden/begrippen/",
+    "cim": "https://cim.ucaiug.io/ns#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "eu": "https://cim.ucaiug.io/ns/eu#",
+    "github": "https://github.com/",
+    "nbnl": "https://begrippen.netbeheernederland.nl/energiesysteembeheer/nl/page/",
+    "nl": "https://cim.ucaiug.io/ns/nl#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@id": "urn:uuid:5bdf9a6d-ef38-4c4d-a6ee-42a9accdec64",
+  "dcterms:issued": {
+    "@value": "2026-03-18T00:00:00Z",
+    "@type": "xsd:dateTime"
+  },
+  "dcterms:publisher": {
+    "@id": "urn:uuid:023137af-5b53-4bb4-8687-4ea19d53cf78",
+    "dcterms:title": "Netbeheer Nederland"
+  },
+  "dcterms:conformsTo": [
+    {
+      "@id": "https://modellen.netbeheernederland.nl/object-register/1.1"
+    }
+  ],
+  "@graph": [
+    {
+      "@id": "urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be",
+      "@type": "cim:GeographicalRegion",
+      "cim:IdentifiedObject.mRID": "3061d9bc-a20e-4b72-85b7-042c731f86be",
+      "cim:IdentifiedObject.name": "NL"
+    },
+    {
+      "@id": "urn:uuid:158a245d-79f4-4380-bf77-5f128dc3dee8",
+      "@type": "cim:SubGeographicalRegion",
+      "cim:SubGeographicalRegion.Region": {
+        "@id": "urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be"
+      },
+      "cim:IdentifiedObject.mRID": "158a245d-79f4-4380-bf77-5f128dc3dee8",
+      "cim:IdentifiedObject.name": "Enexis Netbeheer B.V."
+    },
+    {
+      "@id": "urn:uuid:4f74c8e2-adb5-4815-9607-eb00fb6a0d55",
+      "@type": "cim:SubGeographicalRegion",
+      "cim:SubGeographicalRegion.Region": {
+        "@id": "urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be"
+      },
+      "cim:IdentifiedObject.mRID": "4f74c8e2-adb5-4815-9607-eb00fb6a0d55",
+      "cim:IdentifiedObject.name": "Liander N.V."
+    },
+    {
+      "@id": "urn:uuid:0d00cb60-dd49-4d00-a720-19a0025807f0",
+      "@type": "cim:SubGeographicalRegion",
+      "cim:SubGeographicalRegion.Region": {
+        "@id": "urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be"
+      },
+      "cim:IdentifiedObject.mRID": "0d00cb60-dd49-4d00-a720-19a0025807f0",
+      "cim:IdentifiedObject.name": "Stedin Netbeheer B.V."
+    },
+    {
+      "@id": "urn:uuid:2128cb2f-9425-4cf7-9462-9fd59e06542d",
+      "@type": "cim:SubGeographicalRegion",
+      "cim:SubGeographicalRegion.Region": {
+        "@id": "urn:uuid:3061d9bc-a20e-4b72-85b7-042c731f86be"
+      },
+      "cim:IdentifiedObject.mRID": "2128cb2f-9425-4cf7-9462-9fd59e06542d",
+      "cim:IdentifiedObject.name": "TenneT TSO B.V."
+    },
+    {
+      "@id": "urn:uuid:b7482b2f-bcb8-46e9-99b1-e0cd09f3c205",
+      "@type": "cim:BaseVoltage",
+      "cim:BaseVoltage.nominalVoltage": {
+        "@id": "urn:uuid:1de33b4b-052e-45cb-acac-8e887fb8af18"
+      },
+      "cim:IdentifiedObject.description": "Base voltage defined by ENTSO-E 0.4 kV",
+      "cim:IdentifiedObject.mRID": "b7482b2f-bcb8-46e9-99b1-e0cd09f3c205",
+      "cim:IdentifiedObject.name": "AC-0-4"
+    },
+    {
+      "@id": "urn:uuid:45b9413e-a116-4952-8cf8-aeb4b2e53348",
+      "@type": "cim:BaseVoltage",
+      "cim:BaseVoltage.nominalVoltage": {
+        "@id": "urn:uuid:95581209-d904-488a-b3f1-015b00d15025"
+      },
+      "cim:IdentifiedObject.description": "Base voltage defined by ENTSO-E 10 kV",
+      "cim:IdentifiedObject.mRID": "45b9413e-a116-4952-8cf8-aeb4b2e53348",
+      "cim:IdentifiedObject.name": "AC-10"
+    },
+    {
+      "@id": "urn:uuid:b8e17237e0ca4fca9e4e285b80ab30d0",
+      "@type": "cim:BaseVoltage",
+      "cim:BaseVoltage.nominalVoltage": {
+        "@id": "urn:uuid:155123d9-c7d6-493e-9e82-a451b5791550"
+      },
+      "cim:IdentifiedObject.description": "Base voltage defined by ENTSO-E 110 kV",
+      "cim:IdentifiedObject.mRID": "b8e17237e0ca4fca9e4e285b80ab30d0",
+      "cim:IdentifiedObject.name": "AC-110"
+    },
+    {
+      "@id": "urn:uuid:e50ca4bd591d4c30bd6eca3635f70516",
+      "@type": "cim:BaseVoltage",
+      "cim:BaseVoltage.nominalVoltage": {
+        "@id": "urn:uuid:a22b6bf3-33ab-4f82-89c5-0d427625f2da"
+      },
+      "cim:IdentifiedObject.description": "Base voltage defined by ENTSO-E 150 kV",
+      "cim:IdentifiedObject.mRID": "e50ca4bd591d4c30bd6eca3635f70516",
+      "cim:IdentifiedObject.name": "AC-150"
+    },
+    {
+      "@id": "urn:uuid:1de33b4b-052e-45cb-acac-8e887fb8af18",
+      "@type": "cim:Voltage",
+      "cim:Voltage.multiplier": {
+        "@id": "cim:UnitMultiplier.k"
+      },
+      "cim:Voltage.unit": {
+        "@id": "cim:UnitSymbol.V"
+      },
+      "cim:Voltage.value": {
+        "@value": 0.4,
+        "@type": "xsd:float"
+      }
+    },
+    {
+      "@id": "urn:uuid:95581209-d904-488a-b3f1-015b00d15025",
+      "@type": "cim:Voltage",
+      "cim:Voltage.multiplier": {
+        "@id": "cim:UnitMultiplier.k"
+      },
+      "cim:Voltage.unit": {
+        "@id": "cim:UnitSymbol.V"
+      },
+      "cim:Voltage.value": {
+        "@value": 10.0,
+        "@type": "xsd:float"
+      }
+    },
+    {
+      "@id": "urn:uuid:155123d9-c7d6-493e-9e82-a451b5791550",
+      "@type": "cim:Voltage",
+      "cim:Voltage.multiplier": {
+        "@id": "cim:UnitMultiplier.k"
+      },
+      "cim:Voltage.unit": {
+        "@id": "cim:UnitSymbol.V"
+      },
+      "cim:Voltage.value": {
+        "@value": 110.0,
+        "@type": "xsd:float"
+      }
+    },
+    {
+      "@id": "urn:uuid:a22b6bf3-33ab-4f82-89c5-0d427625f2da",
+      "@type": "cim:Voltage",
+      "cim:Voltage.multiplier": {
+        "@id": "cim:UnitMultiplier.k"
+      },
+      "cim:Voltage.unit": {
+        "@id": "cim:UnitSymbol.V"
+      },
+      "cim:Voltage.value": {
+        "@value": 150.0,
+        "@type": "xsd:float"
+      }
+    }
+  ]
+}

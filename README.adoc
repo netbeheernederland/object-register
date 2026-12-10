@@ -1,7 +1,17 @@
 = Object Register
 
-After updating the `object-register.latest.yml` file, run the following
-command to re-generate the index page manually.
+== Updating
+
+Modify the `src/examples/object-register.latest.yml` file to add/remove
+instances. Update the `src/model/object_register.linkml.yml` if new classes are
+added to the _Object Register_. After updating the `object-register.latest.yml`
+file, update the `@id` for the file using a `uuid4` generator.
+
+== Generating
+
+After updating the `object-register.latest.yml` file and building the _Object
+Register_ through `just build`, run the following command to generate the
+index page manually. Commit the updated `index.adoc` and push to Github.
 
 [source,bash]
 ----

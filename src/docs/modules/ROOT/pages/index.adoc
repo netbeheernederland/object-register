@@ -21,6 +21,10 @@ authoritative source.
 This list is maintained by _Team Semantiek_ and is considered authoritative
 within the scope of the object register.
 
+== JSON-LD Source
+
+* xref:schema:attachment$examples/jsonld/object-register.latest.jsonld[NBNL Object Register JSON-LD source latest]
+
 
 
 
@@ -159,44 +163,44 @@ within the scope of the object register.
 
 |cde68de9-b722-4da5-a6cf-5a72edfa9d09
 |EC-PTE
-|
-|
+|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |0d66e108-3699-47a0-a331-2f4c5aada823
 |PTE-PTE
-|
-|
+|Bridge between to hierarchical `PowerTransformerEnd`-s
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |a6df215c-1115-4248-84f2-d2e38b065833
 |CP-PTE
-|
-|
+|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`, but limited to EV charge points (cluster of charge points)
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |648dc2f8-e15f-4b24-908f-4e023dcaf232
 |BP-PTE
-|
-|
+|Bridge between a `BoundaryPoint` and a `PowerTransformerEnd`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |187197e5-d162-4096-a1cc-1b71be43876f
 |EC-BP
-|
-|
+|One or more `EnergyConsumer`-s related to the `BoundaryPoint`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |16376cba-70e8-49b0-b840-b3fa0d4ac434
 |EC-ACL
-|
-|
+|One or more `EnergyConsumer`-s related to the feeding area of a `ACLineSegment`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |89eec545-9ff8-4a0d-a328-b8d6200179a8
 |ACL-BP
-|
-|
+|One or more `ACLineSegment`-s related to the `BoundaryPoint`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |===
@@ -229,7 +233,7 @@ within the scope of the object register.
 
 |3061d9bc-a20e-4b72-85b7-042c731f86be
 |NL
-|
+|The Netherlands is a country in Western Europe, bordered by Germany to the east, Belgium to the south and the North Sea to the west and north.
 |https://www.iso.org/obp/ui/#iso:pub:PUB500001:en[Definition]
 
 
@@ -246,49 +250,49 @@ within the scope of the object register.
 
 |9720c3bf-c710-48e8-958e-7bcc249a7304
 |Coteq Netbeheer B.V.
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
 |158a245d-79f4-4380-bf77-5f128dc3dee8
 |Enexis Netbeheer B.V.
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
 |43da9130-5c92-4cc0-bcdb-231295386b4f
 |Gasunie Transport Services B.V.
-|
+|Transmission System Operator (TSO)
 |https://begrippen.netbeheernederland.nl/doc/ra9pp[Definition]
 
 
 |4f74c8e2-adb5-4815-9607-eb00fb6a0d55
 |Liander N.V.
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
 |c2f1ba6c-2429-4fc1-9d19-50bf9c1be528
 |N.V. RENDO
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
 |0d00cb60-dd49-4d00-a720-19a0025807f0
 |Stedin Netbeheer B.V.
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
 |2128cb2f-9425-4cf7-9462-9fd59e06542d
 |TenneT TSO B.V.
-|
+|Transmission System Operator (TSO)
 |https://begrippen.netbeheernederland.nl/doc/ra9pp[Definition]
 
 
 |21ba2c21-33a7-487d-9618-789334963e62
 |Westland Infra Netbeheer B.V.
-|
+|Distribution System Operator (DSO)
 |https://begrippen.netbeheernederland.nl/doc/jwdiz[Definition]
 
 
