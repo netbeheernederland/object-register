@@ -1,5 +1,5 @@
-id: https://modellen.netbeheernederland.nl/object-register-poc
-name: object-register-poc
+id: https://modellen.netbeheernederland.nl/object-register
+name: object-register
 description: |-
     Information model and master data for the NBNL Object Register.
 title: Object Register
@@ -15,7 +15,7 @@ prefixes:
   unit: http://qudt.org/vocab/unit/
   skos: http://www.w3.org/2004/02/skos/core#
 annotations:
-  model_uri: https://modellen.netbeheernederland.nl/object-register-poc
+  model_uri: https://modellen.netbeheernederland.nl/object-register
   exchange_format: application/ld+json
   model_type: data-product
 enums:
