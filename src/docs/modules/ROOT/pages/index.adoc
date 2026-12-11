@@ -9,7 +9,7 @@ Maintainer::
 
 
 Release date::
-    2026-10-28
+    2026-12-11
 
 
 The _NBNL Object Register_ is a predefined, controlled set of permissible
@@ -23,7 +23,7 @@ within the scope of the object register.
 
 == JSON-LD Source
 
-* xref:schema:attachment$examples/jsonld/object-register.latest.jsonld[NBNL Object Register JSON-LD source latest]
+* xref:schema:attachment$examples/jsonld/object-register.jsonld[NBNL Object Register JSON-LD source]
 
 
 

@@ -49,7 +49,7 @@ within the scope of the object register.
 
 == JSON-LD Source
 
-* xref:schema:attachment$examples/jsonld/object-register.latest.jsonld[NBNL Object Register JSON-LD source latest]
+* xref:schema:attachment$examples/jsonld/object-register.jsonld[NBNL Object Register JSON-LD source]
 
 {% set excluded_types = [
     'cim:Voltage'
