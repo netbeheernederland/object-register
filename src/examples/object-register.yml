@@ -12,7 +12,7 @@
 '@id': urn:uuid:d8251c01-b5b9-4167-b976-e35d8896abae
 dcterms:title: NBNL Object Register
 dcterms:issued:
-  '@value': "2026-10-28T00:00:00Z"
+  '@value': "2026-12-11T00:00:00Z"
   '@type': xsd:dateTime
 dcterms:publisher:
   '@id': urn:uuid:023137af-5b53-4bb4-8687-4ea19d53cf78
