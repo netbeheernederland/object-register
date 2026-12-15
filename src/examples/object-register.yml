@@ -454,7 +454,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:cde68de9-b722-4da5-a6cf-5a72edfa9d09
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: cde68de9-b722-4da5-a6cf-5a72edfa9d09
-    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` or `PowerTransformer`-s in case of gridsafety
     cim:IdentifiedObject.name: 'EC-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker
@@ -462,7 +462,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:0d66e108-3699-47a0-a331-2f4c5aada823
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 0d66e108-3699-47a0-a331-2f4c5aada823
-    cim:IdentifiedObject.description: Bridge between to hierarchical `PowerTransformerEnd`-s
+    cim:IdentifiedObject.description: Bridge between hierarchical `PowerTransformerEnd`-s
     cim:IdentifiedObject.name: 'PTE-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker
@@ -470,7 +470,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:a6df215c-1115-4248-84f2-d2e38b065833
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: a6df215c-1115-4248-84f2-d2e38b065833
-    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`, but limited to EV charge points (cluster of charge points)
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` (or `PowerTransformer`-s in case of gridsafety), but limited to EV charge points (cluster of charge points)
     cim:IdentifiedObject.name: 'CP-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker
@@ -478,7 +478,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:648dc2f8-e15f-4b24-908f-4e023dcaf232
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: 648dc2f8-e15f-4b24-908f-4e023dcaf232
-    cim:IdentifiedObject.description: Bridge between a `BoundaryPoint` and a `PowerTransformerEnd`
+    cim:IdentifiedObject.description: Bridge between a `BoundaryPoint` and a `PowerTransformerEnd` or `PowerTransformer`-s in case of gridsafety
     cim:IdentifiedObject.name: 'BP-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker
@@ -504,5 +504,13 @@ dcterms:conformsTo:
     cim:IdentifiedObject.mRID: 89eec545-9ff8-4a0d-a328-b8d6200179a8
     cim:IdentifiedObject.description: One or more `ACLineSegment`-s related to the `BoundaryPoint`
     cim:IdentifiedObject.name: 'ACL-BP'
+    skos:exactMatch:
+      '@id': https://cim.ucaiug.io/ns#BusNameMarker
+  # --- cim:BusNameMarker (ACL-PTE) --------------------------------------------
+  - '@id': urn:uuid:e7fd83be-9fce-4cbd-990b-4fcf31bfd596
+    '@type': cim:BusNameMarker
+    cim:IdentifiedObject.mRID: e7fd83be-9fce-4cbd-990b-4fcf31bfd596
+    cim:IdentifiedObject.description: One or more `ACLineSegment`-s related to a `PowerTransformerEnd` or `PowerTransformer`-s in case of gridsafety
+    cim:IdentifiedObject.name: 'ACL-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker
