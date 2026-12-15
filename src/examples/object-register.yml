@@ -454,7 +454,7 @@ dcterms:conformsTo:
   - '@id': urn:uuid:cde68de9-b722-4da5-a6cf-5a72edfa9d09
     '@type': cim:BusNameMarker
     cim:IdentifiedObject.mRID: cde68de9-b722-4da5-a6cf-5a72edfa9d09
-    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` or `PowerTransformer`-s in case of gridsafety
+    cim:IdentifiedObject.description: One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` or `PowerTransformer`-s in case of grid safety
     cim:IdentifiedObject.name: 'EC-PTE'
     skos:exactMatch:
       '@id': https://cim.ucaiug.io/ns#BusNameMarker

@@ -163,25 +163,25 @@ within the scope of the object register.
 
 |cde68de9-b722-4da5-a6cf-5a72edfa9d09
 |EC-PTE
-|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`
+|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` or `PowerTransformer`-s in case of grid safety
 |https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |0d66e108-3699-47a0-a331-2f4c5aada823
 |PTE-PTE
-|Bridge between to hierarchical `PowerTransformerEnd`-s
+|Bridge between hierarchical `PowerTransformerEnd`-s
 |https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |a6df215c-1115-4248-84f2-d2e38b065833
 |CP-PTE
-|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer`, but limited to EV charge points (cluster of charge points)
+|One or more `EnergyConsumer`-s related to the feeding area of a `PowerTransformer` (or `PowerTransformer`-s in case of gridsafety), but limited to EV charge points (cluster of charge points)
 |https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
 |648dc2f8-e15f-4b24-908f-4e023dcaf232
 |BP-PTE
-|Bridge between a `BoundaryPoint` and a `PowerTransformerEnd`
+|Bridge between a `BoundaryPoint` and a `PowerTransformerEnd` or `PowerTransformer`-s in case of gridsafety
 |https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
@@ -200,6 +200,12 @@ within the scope of the object register.
 |89eec545-9ff8-4a0d-a328-b8d6200179a8
 |ACL-BP
 |One or more `ACLineSegment`-s related to the `BoundaryPoint`
+|https://cim.ucaiug.io/ns#BusNameMarker[Definition]
+
+
+|e7fd83be-9fce-4cbd-990b-4fcf31bfd596
+|ACL-PTE
+|One or more `ACLineSegment`-s related to a `PowerTransformerEnd` or `PowerTransformer`-s in case of gridsafety
 |https://cim.ucaiug.io/ns#BusNameMarker[Definition]
 
 
